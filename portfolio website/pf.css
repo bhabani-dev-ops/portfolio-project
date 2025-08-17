@@ -1,0 +1,165 @@
+@import url('https://fonts.googleapis.com/css2?family=poppins:wght@300;400;500;600;700;800;900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    box-sizing: border-box;
+    font-family: 'poppins', sans-serif;
+}
+
+body{
+    background-color: #1f242d;
+
+}
+
+a{
+    color: aliceblue;
+}
+
+.navbar{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width:100%;
+    padding:25px 9%;
+    /* background-color: slateblue; */
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    z-index:100;
+}
+
+.navbar .logo{
+  font-size:20px;
+  font-weight:300;
+}
+
+.navbar ul{
+    display: flex;
+}
+
+.navbar ul li{
+    list-style: none;
+    margin-left:25px;
+}
+
+.navbar ul li a{
+    font-size:15px;
+    font-weight:500;
+    transition: .5s;
+}
+
+.navbar ul li:hover a{
+    color: #7cf03d;
+}
+
+.home{
+    display: flex;
+    align-items: center;
+    height: 100vh;
+    padding: 60px 9% 0;
+    color: #fff;
+}
+
+.home-info h1{
+    font-size:25px;
+}
+
+.home-info h2{
+    font-size: 15px;
+   
+}
+
+.home-info h2 span{
+    display: inline-block;
+    color: transparent;
+    -webkit-text-stroke: .7px #7cf03d;
+    animation: display-text 4s linear infinite;
+    animation-delay: calc(-2s * var(--i));
+}
+
+@keyframes display-text {
+
+    25%,100% {
+        display: none;
+    }
+}
+
+.home-info p{
+    font-size:10px;
+    margin:5px 0 10px;
+}
+
+.btn-sci{
+    display: flex;
+    align-items: center;
+}
+
+.btn{
+    display: inline-block;
+    padding:10px 30px;
+    background:#7cf03d;
+    border: 2px solid #7cf03d;
+    border-radius: 40px;
+    box-shadow: 0 0 10px #7cf03d;
+    font-size: 16px;
+    color:#1f242d;
+    font-weight:600;
+    transition: .5s;
+}
+
+.btn:hover{
+    background:transparent;
+    color: #7cf03d;
+    box-shadow: none;
+}
+
+
+.sci a{
+    display: inline-flex;
+    padding: 8px;
+    border: 2px solid #7cf03d;
+    border-radius: 50%;
+    font-size:2rem;
+    color: #7cf03d;
+    margin: 0 8px;
+    height:2rem;
+}
+
+.sci a:hover{
+    background:#7cf03d;
+    color: #1f242d;
+    box-shadow: 0 0 10px #7cf03d;
+}
+
+.img-box{
+    position:relative;
+    width:32vw;
+    height:32vw;
+    background:#7cf03d;
+    border-radius: 50%;
+    padding:5px;
+    display: flex;
+    overflow: hidden;
+}
+
+.img-item{
+    position:relative;
+    width: 100%;
+    height:100%;
+    background:#1f242d;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    z-index:1;
+    overflow: hidden;
+}
+
+.img-item img{
+    position: relative;
+    bottom: 0.55 px;
+    display:inline-block;
+    width: 85%;
+    object-fit:cover;
+}
